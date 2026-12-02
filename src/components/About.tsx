@@ -31,7 +31,7 @@ export function About() {
             <dt className="text-xs uppercase tracking-[0.25em] text-white/45">
               Adresse
             </dt>
-            <dd className="mt-2 text-lg leading-relaxed">
+            <dd className="salon-address mt-2 text-lg leading-relaxed no-underline">
               {SALON.address}
               <br />
               {SALON.city}

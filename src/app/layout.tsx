@@ -28,6 +28,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/logo.svg",
   },
+  other: {
+    "format-detection": "telephone=no, address=no, email=no",
+  },
 };
 
 export const viewport: Viewport = {

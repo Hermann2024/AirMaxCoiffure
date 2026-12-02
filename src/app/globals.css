@@ -102,3 +102,13 @@ textarea,
 button {
   font: inherit;
 }
+
+/* Pas de soulignement auto (Safari / détection d'adresse) */
+.salon-address,
+.salon-address a,
+a[x-apple-data-detectors] {
+  color: inherit !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}

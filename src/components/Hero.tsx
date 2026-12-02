@@ -32,7 +32,7 @@ export function Hero() {
         />
         <p className="animate-fade-up mt-5 max-w-lg text-base font-light leading-relaxed text-white/78 delay-250 md:text-lg">
           Coupes nettes, dégradés précis.
-          <span className="mt-2 block text-sm tracking-wide text-white/70 md:text-base">
+          <span className="salon-address mt-2 block text-sm tracking-wide text-white/70 no-underline md:text-base">
             {SALON.fullAddress}
           </span>
         </p>
