@@ -8,10 +8,10 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-5 py-14 md:flex-row md:items-end md:justify-between">
         <div>
           <Logo invert size={48} />
-          <p className="mt-5 max-w-sm text-sm text-white/55">
-            Salon de coiffure · {SALON.area}
+          <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/55">
+            Salon de coiffure
             <br />
-            {SALON.address}, {SALON.city}
+            {SALON.fullAddress}
           </p>
         </div>
 

@@ -7,6 +7,8 @@ export const SALON = {
   address: "242 Rue des Postes",
   city: "59000 Lille",
   area: "Porte des Postes",
+  /** Adresse complète affichée sur le site */
+  fullAddress: "242 Rue des Postes, 59000 Lille — Porte des Postes",
   email: "contact@airmax-coiffure.fr",
   hours: {
     label: "Mar – Sam · 10h – 19h",
