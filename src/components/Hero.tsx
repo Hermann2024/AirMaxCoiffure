@@ -17,17 +17,23 @@ export function Hero() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(43,108,176,0.35),transparent_55%)]" />
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-end px-5 pb-16 pt-28 md:pb-24">
-        <p className="animate-fade-up mb-4 text-xs uppercase tracking-[0.35em] text-white/70">
-          {SALON.area} · Lille
+        <p className="animate-fade-up mb-5 text-[0.7rem] uppercase tracking-[0.42em] text-white/65">
+          AirMax Coiffure · {SALON.area}
         </p>
-        <h1 className="animate-fade-up font-[family-name:var(--font-display)] text-[clamp(3.4rem,12vw,7.5rem)] leading-[0.9] tracking-[0.08em] text-white delay-100">
-          AIRMAX
+        <p className="animate-fade-up font-[family-name:var(--font-elegant)] text-[clamp(1.45rem,3.4vw,2rem)] font-medium italic tracking-[0.02em] text-white/90 delay-100">
+          Bienvenue chez
+        </p>
+        <h1 className="animate-fade-up mt-1 font-[family-name:var(--font-display)] text-[clamp(3.2rem,11vw,6.8rem)] leading-[0.92] tracking-[0.06em] text-white delay-150">
+          Pythagore
         </h1>
-        <p className="animate-fade-up mt-5 max-w-md text-base text-white/80 delay-200 md:text-lg">
-          Coupes nettes, dégradés précis. Réservez en ligne, Pythagore vous
-          accueille à Porte des Postes.
+        <div
+          className="animate-fade-up mt-5 h-px w-16 bg-gradient-to-r from-white/70 to-transparent delay-200"
+          aria-hidden="true"
+        />
+        <p className="animate-fade-up mt-5 max-w-md text-base font-light leading-relaxed text-white/78 delay-250 md:text-lg">
+          Coupes nettes, dégradés précis — un accueil soigné à Porte des Postes.
         </p>
-        <div className="animate-fade-up mt-8 flex flex-wrap items-center gap-4 delay-300">
+        <div className="animate-fade-up mt-9 flex flex-wrap items-center gap-4 delay-300">
           <Link
             href="/reserver"
             className="bg-white px-7 py-3.5 text-sm font-semibold tracking-wide text-[var(--navy)] transition hover:bg-[var(--blue)] hover:text-white"

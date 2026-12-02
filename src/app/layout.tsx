@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Outfit, Bebas_Neue } from "next/font/google";
+import { Outfit, Bebas_Neue, Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -14,10 +14,17 @@ const bebas = Bebas_Neue({
   weight: "400",
 });
 
+const cormorant = Cormorant_Garamond({
+  variable: "--font-elegant",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+});
+
 export const metadata: Metadata = {
-  title: "AirMax Coiffure · Porte des Postes, Lille",
+  title: "AirMax Coiffure · Bienvenue chez Pythagore",
   description:
-    "Salon de coiffure AirMax à Lille Porte des Postes. Réservez en ligne chez Pythagore — coupe, dégradé, barbe.",
+    "Bienvenue chez Pythagore — salon AirMax à Lille Porte des Postes. Réservez en ligne : coupe, dégradé, barbe.",
   icons: {
     icon: "/logo.svg",
   },
@@ -35,7 +42,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={`${outfit.variable} ${bebas.variable} h-full`}>
+    <html
+      lang="fr"
+      className={`${outfit.variable} ${bebas.variable} ${cormorant.variable} h-full`}
+    >
       <body className="min-h-full antialiased">{children}</body>
     </html>
   );
