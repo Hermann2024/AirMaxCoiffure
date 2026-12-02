@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="AirMax">
+  <rect width="200" height="200" rx="28" fill="#0B1F3A"/>
+  <path d="M100 38 L148 150 H128 L118 122 H82 L72 150 H52 Z M90 98 H110 L100 68 Z" fill="#FFFFFF"/>
+  <rect x="58" y="158" width="84" height="8" rx="2" fill="#2B6CB0"/>
+  <text x="100" y="186" text-anchor="middle" font-family="Arial Black, Helvetica, sans-serif" font-size="14" letter-spacing="4" fill="#FFFFFF">AIRMAX</text>
+</svg>

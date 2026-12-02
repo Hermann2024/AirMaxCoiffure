@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d76a9e45-1ee6-4339-963b-09c8f6567b8a",
+    "serviceId": "degrade",
+    "serviceName": "Dégradé",
+    "duration": 30,
+    "price": 12,
+    "date": "2026-12-02",
+    "time": "11:00",
+    "clientName": "Test Client",
+    "clientPhone": "0600000000",
+    "note": "Dégradé bas",
+    "status": "pending",
+    "createdAt": "2026-11-28T18:17:48.350Z"
+  }
+]

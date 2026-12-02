@@ -1,0 +1,10 @@
+# Blueprint Render — AirMax Coiffure (Next.js)
+services:
+  - type: web
+    name: airmax-coiffure
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
